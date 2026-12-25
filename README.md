@@ -1,10 +1,12 @@
 # छुपा नाम · Chhupa Naam
 
+![An open palm covered in mehndi, with letters hidden in the petals](public/og.jpg)
+
 At many Indian weddings the groom's name is hidden in the bride's mehndi, and he has to find it.
 Chhupa Naam brings that game to any hand: it fits a mehndi design to a photo of your palm, hides a name
 in the petals, and turns it into a link that asks a friend to find it.
 
-**Try it:** https://preview-gkel--chhupa-naam.amplify.app
+**Try it:** https://chhupa-naam.amplify.app
 
 ## What it does
 
@@ -58,6 +60,7 @@ Only want the drawing part? `npm run dev` needs neither Docker nor AWS; puzzles 
 aws login
 aws amplifygen3 create        # once
 aws amplifygen3 deploy        # builds, applies migrations/, prints the preview URL
+aws amplifygen3 deploy -e production
 ```
 
 ## Check it
